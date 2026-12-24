@@ -1,5 +1,39 @@
-# ScamSpotter — Paste the suspicious message. Know in seconds if it's a scam.
+<!-- yowanda-polish:start -->
+<div align="center">
 
+# 🛡️ Scamspotter
+
+### Paste the suspicious message. Know in seconds if it's a scam.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=720&lines=Paste+the+suspicious+message.+Know+in+seconds+if+it%27s+a+scam.;Security+Tooling+%C2%B7+HTML;Built+by+%40yowanda" alt="Project typing banner" />
+
+<br/>
+
+![Stack: HTML](https://img.shields.io/badge/Stack-HTML-2f81f7?style=for-the-badge&logo=html5&logoColor=white) ![Type: Security Tooling](https://img.shields.io/badge/Type-Security%20Tooling-24292f?style=for-the-badge) [![Stars](https://img.shields.io/github/stars/yowanda/scamspotter?style=for-the-badge&color=2f81f7)](https://github.com/yowanda/scamspotter/stargazers) [![Last commit](https://img.shields.io/github/last-commit/yowanda/scamspotter?style=for-the-badge&color=2f81f7)](https://github.com/yowanda/scamspotter/commits)
+
+</div>
+
+---
+
+## ✨ At a glance
+
+| | |
+|---|---|
+| **Project** | `scamspotter` |
+| **Category** | 🛡️ Security Tooling |
+| **Primary stack** | HTML |
+| **Visibility** | Public |
+
+<details>
+<summary><b>About this repository</b></summary>
+
+Part of [@yowanda](https://github.com/yowanda)'s security tooling portfolio. The original project documentation is preserved below.
+
+</details>
+
+---
+
+<!-- yowanda-polish:end -->
 Scam messages work because they rush you. ScamSpotter slows the moment down:
 paste the SMS, email, WhatsApp or DM, and it checks the text against the
 red-flag patterns real scams use — fake urgency, prize bait, impersonation,
@@ -46,3 +80,13 @@ https://yowanda.github.io/scamspotter/
 
 No message you paste leaves the browser, except the optional Gemini request
 when you ask for a second opinion. No tracking, no account.
+
+---
+
+<div align="center">
+
+Built and maintained by [@yowanda](https://github.com/yowanda) · [Back to top](#readme)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2f81f7&height=70&section=footer" alt="" />
+
+</div>
